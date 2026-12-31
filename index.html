@@ -39,6 +39,8 @@
     .ok { background: #dcf2e3; color: #136c34; }
     .soon { background: #fdf0cc; color: #825b00; }
     .bad { background: #fbdfe1; color: #9c1520; }
+    .payment-notice { margin-top: 14px; border: 2px solid #b81f2a; border-inline-start-width: 6px; border-radius: 6px; padding: 12px 16px; background: #fff1f1; color: #721c24; font-weight: 600; }
+    .payment-notice p { margin: 0; }
     #copy-status { position: fixed; inset-inline: 16px; bottom: 16px; z-index: 1; width: fit-content; max-width: calc(100% - 32px); margin: auto; padding: 9px 14px; border-radius: 6px; color: #fff; background: #14263f; box-shadow: 0 3px 12px #0003; }
     #copy-status[hidden] { display: none; }
     @media (max-width: 560px) {
@@ -83,6 +85,7 @@
       <a href="#debts" data-en="Debt clearance certificate">شهادة المديونيات</a>
       <a href="#iso" data-en="ISO certificates">شهادات الأيزو</a>
       <a href="#chamber" data-en="Chamber of commerce membership">عضوية الغرفة التجارية</a>
+      <a href="#banks" data-en="Banks">البنوك</a>
     </div>
   </nav>
   <main>
@@ -248,6 +251,19 @@
         </tbody>
       </table>
       <div class="dl"><a class="btn" href="documents/chamber-membership.pdf" download data-en="Download chamber membership certificate">تحميل شهادة عضوية الغرفة التجارية</a></div>
+    </section>
+    <section id="banks">
+      <h2 data-en="Banks">البنوك</h2>
+      <table>
+        <tbody>
+          <tr><th scope="row" data-en="Bank">البنك</th><td>البنك الأهلي السعودي (Saudi National Bank)</td></tr>
+          <tr><th scope="row" data-en="Bank">البنك</th><td>مصرف الراجحي (Al Rajhi Bank)</td></tr>
+        </tbody>
+      </table>
+      <div class="dl"><a class="btn" href="https://almouizkh-eng.github.io/payment-page/" target="_blank" rel="noopener noreferrer" data-en="View payment details">عرض بيانات السداد</a></div>
+      <aside class="payment-notice" role="note">
+        <p data-en="Notice: Check the beneficiary name before transferring and call us on 0138302022 to verify. Do not accept any change of account details sent by message without phone confirmation.">تنبيه: تأكد من اسم المستفيد قبل التحويل، واتصل بنا على 0138302022 للتحقق. لا تعتمد أي تغيير في الحسابات يصلك برسالة دون تأكيد هاتفي.</p>
+      </aside>
     </section>
   </main>
   <p id="copy-status" role="status" aria-live="polite" hidden></p>
